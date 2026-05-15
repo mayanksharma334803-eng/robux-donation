@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Robux Donation Form</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0b0e23;
+      color: white;
+      margin: 0;
+      padding: 20px;
+      text-align: center;
+    }
+    .container {
+      max-width: 500px;
+      margin: 50px auto;
+      background: #161c33;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+    }
+    h1 {
+      color: #4bd2ff;
+      margin-bottom: 5px;
+    }
+    p.subtitle {
+      color: #cccccc;
+      font-size: 14px;
+      margin-bottom: 25px;
+    }
+    .note {
+      background: #332200;
+      color: #ffdd88;
+      padding: 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      margin-bottom: 20px;
+    }
+    label {
+      display: block;
+      text-align: left;
+      margin-top: 10px;
+      margin-bottom: 5px;
+      font-weight: 600;
+    }
+    input[type="text"],
+    input[type="number"],
+    input[type="email"] {
+      width: 100%;
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid #444;
+      background: #222;
+      color: white;
+      box-sizing: border-box;
+      margin-bottom: 15px;
+    }
+    button {
+      background: #4bd2ff;
+      color: #000;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    button:hover {
+      background: #39b0d6;
+    }
+    footer {
+      margin-top: 30px;
+      font-size: 12px;
+      color: #999;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🎁 Robux Donation for Subscribers</h1>
+    <p class="subtitle">
+      Main apne subscribers ko 250–270 Robux donate kar raha hoon.<br/>
+      Niche form bharke submit karo, main aapko Robux bhej dunga.
+    </p>
+
+    <div class="note">
+      <b>⚠ नोट:</b> Mujhe sirf aapka <b>Roblox Username</b> chahiye.<br>
+      <b>Kabhi bhi apna password kisi ko mat do.</b>
+    </div>
+
+    <form action="https://formspree.io/f/your_form_id_here" method="POST">
+      <label for="username">Roblox Username *</label>
+      <input
+        type="text"
+        id="username"
+        name="username"
+        placeholder="jaise: MayankGamer"
+        required
+      />
+
+      <label for="discord">Discord Username (optional)</label>
+      <input
+        type="text"
+        id="discord"
+        name="discord"
+        placeholder="agar chaho to"
+      />
+
+      <label for="email">Email (optional)</label>
+      <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="optional@yourmail.com"
+      />
+
+      <button type="submit">Submit Request</button>
+    </form>
+
+    <footer>
+      Ye website sirf notification / request collect karne ke liye hai.<br>
+      Robux aapke Roblox account par direct roblox ke through hi milenge.
+    </footer>
+  </div>
+</body>
+</html>
